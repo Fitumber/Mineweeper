@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFAE583-B8B7-4846-B860-F115C88DBA27}|MineWeepr.vcxproj|D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FFAE583-B8B7-4846-B860-F115C88DBA27}|MineWeepr.vcxproj|solutionrelative:game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFAE583-B8B7-4846-B860-F115C88DBA27}|MineWeepr.vcxproj|D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FFAE583-B8B7-4846-B860-F115C88DBA27}|MineWeepr.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFAE583-B8B7-4846-B860-F115C88DBA27}|MineWeepr.vcxproj|D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FFAE583-B8B7-4846-B860-F115C88DBA27}|MineWeepr.vcxproj|solutionrelative:game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "game.h",
+              "DocumentMoniker": "D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\game.h",
+              "RelativeDocumentMoniker": "game.h",
+              "ToolTip": "D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\game.h",
+              "RelativeToolTip": "game.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-25T06:48:31.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "game.cpp",
+              "DocumentMoniker": "D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\game.cpp",
+              "RelativeDocumentMoniker": "game.cpp",
+              "ToolTip": "D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\game.cpp",
+              "RelativeToolTip": "game.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-25T06:49:44.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "D:\\Programme\\C\u002B\u002BStudy\\MinesweeperStu\\MineWeepr\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-25T06:44:30.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
